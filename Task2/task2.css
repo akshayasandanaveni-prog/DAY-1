@@ -1,0 +1,37 @@
+
+main{
+    height: auto;
+    width: 100%;
+    background-color: rgb(192, 190, 188);
+    display: flex;
+    justify-content: center;
+   
+}
+.container{
+    height: 100vh;
+    width: 70%;
+    background-color:black;
+    align-items: center;
+    
+
+}
+.box1{
+    height: 25%;
+    width: 100%;
+    background-color: rgb(6, 6, 7);
+}
+.box2{
+    height: 35%;
+    width: 100%;
+    background-color:beige;
+}
+.box3{
+    height: 15%;
+    width: 100%;
+    background-color: rgb(239, 219, 162);
+}
+.box4{
+    height: 25%;
+    width: 100%;
+    background-color: rgb(60, 62, 60);
+}
